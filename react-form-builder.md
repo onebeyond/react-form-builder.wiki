@@ -8,8 +8,9 @@ The react form builder is a library thought to create and customise your forms i
 # Usage
 
 
-```jsx
+```bash
 import React, { Component } from 'react'
+```
 
 import { FormBuilder } from '@guidesmiths/react-form-builder
 import form from '../../forms/question/get.json'
