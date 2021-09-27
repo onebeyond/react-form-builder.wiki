@@ -16,9 +16,24 @@ import React, { Component } from 'react'
 import { FormBuilder } from '@guidesmiths/react-form-builder
 import form from '../../forms/question/get.json'
 
+const onSubmitForm = (data) => {
+    !isLoading &&
+      alert(
+        `You have submitted your form correctly Data: ${'\n'} ${JSON.stringify(
+          data,
+          null,
+          2
+        )}`
+      )
+    setLoading(true)
+    setTimeout(() => {
+      setLoading(false)
+    }, 1000)
+  }
+
 class Example extends Component {
   render() {
-   return <FormBuilder form={form}  />
+   return <FormBuilder form={form} onSubmit={onSubmitForm} />
   }
 }
 ```
