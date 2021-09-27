@@ -22,3 +22,21 @@ class Example extends Component {
   }
 }
 ```
+
+# Live Playground
+
+For examples of react-form-builder in action go to:
+
+http://guidesmiths-react-form-builder.s3-website.eu-central-1.amazonaws.com/
+
+# Formbuilder options
+
+| Option  	| Description  	| Type |   Default	|   	
+|---	|---	|:---:	|:---:	|	
+|   idForm*	|  Id for the form  	|  string 	|  '' 	|   	
+|   form*	|  The json with the questions to create 	|  json  	|   -	|   	
+|   onSubmit*    |   Action to be realised "onSubmit" form    |    function       |   -    |  
+|   language	| Shortcut with the language  to render components in multiple languages (`country`,`date`) <br /> <br /> Available laguages: `es`,`de`,`fr`,`en`  	| string   	|   en	|   
+|  isoCode      |   Isocode of the country to show as default in phone input |  string     | GB
+|  countryAndRegionsData    |  Array of objects with the acronym(s) and the names of the countries that you want to display in the `countrySelect`    |   Array of objects    | -
+|  onLinkOpen       |  function to be executed when there is a custom link  |  function     | - 
