@@ -1,4 +1,3 @@
-#Checkbox
 
 | Option  	| Description  	| Type |   Default	|   	
 |---	|---	|:---:	|:---:	|	
@@ -11,7 +10,7 @@
 |  **registerConfig**       |    |  json     | 
 | required  | Define if the checkbox is required  |  boolean  | false
 
-#Example
+# Example
 
 This is an example of a typical checkbox question:
 
