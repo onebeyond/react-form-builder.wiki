@@ -7,13 +7,16 @@ The react form builder is a library thought to create and customise your forms i
 
 # Usage
 
-`import React, { Component } from 'react'`
 
-`import { FormBuilder } from '@guidesmiths/react-form-builder'`
-`import form from '../../forms/question/get.json'`
+```jsx
+import React, { Component } from 'react'
 
-`class Example extends Component {`
-  `render() {`
-    `return <FormBuilder form={form}  />`
-  `}`
-`}`
+import { FormBuilder } from '@guidesmiths/react-form-builder
+import form from '../../forms/question/get.json'
+
+class Example extends Component {
+  render() {
+   return <FormBuilder form={form}  />
+  }
+}
+```
