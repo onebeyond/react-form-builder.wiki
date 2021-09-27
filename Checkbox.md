@@ -15,16 +15,17 @@
 This is an example of a typical checkbox question:
 
 ```yaml
-{
-  "name": "terms_and_conditions",
-  "label": "This is the label of the checkbox with a [customLink](#customLink) and [normalLink]('shorturl.at/dFT25')",
-  "defaultChecked": false,
-  "errorMessages": {
-    "required": "This field is required"
-  },
-  "registerConfig": {
-    "required": true
-  }
-}
+     {
+          "name": "terms_and_conditions",
+          "label": "This is the label of the checkbox with a [customLink](#customLink) and [normalLink](https://www.dcsl.com/careers/)",
+          "type": "checkbox",
+          "defaultChecked": false,
+          "errorMessages": {
+            "required": "This field is required"
+          },
+          "registerConfig": {
+            "required": true
+          }
+        }
 
 ```
